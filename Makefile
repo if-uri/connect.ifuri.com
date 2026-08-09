@@ -1,6 +1,11 @@
-.PHONY: help
+.PHONY: help doctor-setup
 help:
 	@grep -E "^[a-zA-Z_-]+:.*?## .*$$" $(MAKEFILE_LIST) | awk "BEGIN{FS=\":.*?## \"}{printf \"  %-12s %s\\n\",\$$1,\$$2}"
+
+doctor-setup: ## Verify tools required by the validation suite
+	python3 --version
+	php --version >/dev/null
+	node --version
 
 .PHONY: build-catalog
 build-catalog: ## Rebuild data/connectors.json from connector manifests
