@@ -1,0 +1,794 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "adb",
+      "name": "ADB",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://adb/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "adopt",
+      "name": "Adopt",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://adopt/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "agents",
+      "name": "Agents",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://agents/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "base64",
+      "name": "Base64 (PHP)",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://base64/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "browser-control",
+      "name": "Browser Control",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://browser-control/v0.1.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "calendar",
+      "name": "Calendar",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://calendar/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "camera",
+      "name": "Camera capture + OCR",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://camera/v0.1.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "camera-web",
+      "name": "Camera Web",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://camera-web/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "chat",
+      "name": "Chat Bridge",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://chat/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "connectorgen",
+      "name": "Connectorgen",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://connectorgen/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "doc",
+      "name": "Document text / OCR",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://doc/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "docid",
+      "name": "Docid",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://docid/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "document",
+      "name": "Document",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://document/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "domain-monitor",
+      "name": "Domain Monitor",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://domain-monitor/v0.2.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "email",
+      "name": "Email",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://email/v0.3.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "env",
+      "name": "Environment",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://env/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "flow-repair",
+      "name": "Flow Repair",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://flow-repair/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "fs",
+      "name": "Filesystem duplicates",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://fs/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "get-node",
+      "name": "Get Node",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://get-node/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "github",
+      "name": "GitHub",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://github/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "grpc-transport",
+      "name": "gRPC Transport",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://grpc-transport/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "hash",
+      "name": "Hash (Go)",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://hash/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "him",
+      "name": "Human-in-the-Middle",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://him/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "http-check",
+      "name": "HTTP Check",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://http-check/v0.1.5"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "img2nl",
+      "name": "Screen to Language",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://img2nl/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "invoice",
+      "name": "Invoice field extraction",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://invoice/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "koru",
+      "name": "Koru",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://koru/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "ksef",
+      "name": "KSeF 2.0",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://ksef/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "kvm",
+      "name": "KVM Control",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://kvm/v0.3.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "linkedin",
+      "name": "Linkedin",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://linkedin/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "llm",
+      "name": "Local LLM",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://llm/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "mcp-filesystem",
+      "name": "MCP Filesystem",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://mcp-filesystem/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "message",
+      "name": "Messaging",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://message/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "mqtt",
+      "name": "MQTT Device Bridge",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://mqtt/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "namecheap-dns",
+      "name": "Namecheap DNS",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://namecheap-dns/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "netscan",
+      "name": "Netscan",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://netscan/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "nodeadmin",
+      "name": "Nodeadmin",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://nodeadmin/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr",
+      "name": "OCR",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://ocr/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "pdf",
+      "name": "PDF",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://pdf/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "planfile",
+      "name": "Planfile Tasks",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://planfile/v0.1.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "rdp",
+      "name": "RDP Desktop",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://rdp/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "router",
+      "name": "Router",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://router/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "scanner",
+      "name": "Scanner",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://scanner/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "screen",
+      "name": "Screen Capture",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://screen/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "sheet",
+      "name": "Spreadsheet I/O (XLSX/CSV)",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://sheet/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "smart-crop",
+      "name": "Smart Crop",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://smart-crop/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "sqlite-context",
+      "name": "SQLite Context Store",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://sqlite-context/v0.1.1"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "stepper",
+      "name": "Stepper Motor",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://stepper/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "stt",
+      "name": "Speech to Text",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://stt/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "subactor-agent",
+      "name": "Subactor Agent Control Loop",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://subactor-agent/v0.3.2"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "time-tools",
+      "name": "Time Tools",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://time-tools/v0.1.2"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "twin",
+      "name": "Twin",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://twin/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "urifix",
+      "name": "Urifix",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://urifix/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "urimail",
+      "name": "Email",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://urimail/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "urioffice",
+      "name": "Office Documents",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://urioffice/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "urivision",
+      "name": "Urivision",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://urivision/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "urivision-runtime",
+      "name": "Urivision Runtime",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://urivision-runtime/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "usb",
+      "name": "USB devices",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://usb/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "uuid",
+      "name": "UUID (JavaScript)",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://uuid/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "vdisplay",
+      "name": "Vdisplay",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://vdisplay/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "view",
+      "name": "View",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://view/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "vql",
+      "name": "Visual Query",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://vql/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "webnode",
+      "name": "Webnode",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://webnode/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "webrtc",
+      "name": "WebRTC",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://webrtc/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:804d443c562fc63304fb6aa9baf81131a1333eb5659ed84bdc89cbaa497a9395",
+      "effects": [
+        "read"
+      ],
+      "id": "youtube",
+      "name": "Youtube",
+      "source_id": "CONNECTORS",
+      "source_kind": "connector",
+      "source_path": "data/connectors.json",
+      "uri": "connector://youtube/v0.1.0"
+    }
+  ],
+  "entry_count": 65,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTORS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "data/connectors.registry.policy",
+  "spec_sha256": "sha256:9793531596dc21f9b8cc01dbff89c32fbd74c1e98bb75b07ed4cf34857390e12",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
